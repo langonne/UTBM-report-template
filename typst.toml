@@ -1,15 +1,15 @@
 [package]
-name = "utbm-report"
+name = "zen-utbm-report"
 version = "0.1.0"
-entrypoint = "template/lib.typ"
+entrypoint = "lib.typ"
 authors = ["langonne <https://github.com/langonne>"]
 license = "MIT"
 description = "Minimalist & customizable for submitting UTBM's reports."
-repository = "https://github.com/langonne/utbm-report"
+repository = "https://github.com/langonne/zen-utbm-report"
 keywords = ["UTBM","report"]
 categories = ["report"]
 
 [template]
 path = "template"
-entrypoint = "lib.typ"
+entrypoint = "example.typ"
 thumbnail = "thumbnail.png"
